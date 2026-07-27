@@ -1,0 +1,604 @@
+{
+  "agregados": {
+    "turno1": {
+      "favor": 15,
+      "contra": 7
+    },
+    "turno2": {
+      "favor": 14,
+      "contra": 7
+    },
+    "partidos": [
+      {
+        "partido": "PT",
+        "turno1": {
+          "favor": 0,
+          "contra": 3,
+          "total": 3,
+          "favor_pct": 0.0,
+          "contra_pct": 100.0
+        },
+        "turno2": {
+          "favor": 0,
+          "contra": 3,
+          "total": 3,
+          "favor_pct": 0.0,
+          "contra_pct": 100.0
+        }
+      },
+      {
+        "partido": "PSB",
+        "turno1": {
+          "favor": 0,
+          "contra": 1,
+          "total": 1,
+          "favor_pct": 0.0,
+          "contra_pct": 100.0
+        },
+        "turno2": {
+          "favor": 0,
+          "contra": 1,
+          "total": 1,
+          "favor_pct": 0.0,
+          "contra_pct": 100.0
+        }
+      },
+      {
+        "partido": "MDB",
+        "turno1": {
+          "favor": 5,
+          "contra": 0,
+          "total": 5,
+          "favor_pct": 100.0,
+          "contra_pct": 0.0
+        },
+        "turno2": {
+          "favor": 5,
+          "contra": 0,
+          "total": 5,
+          "favor_pct": 100.0,
+          "contra_pct": 0.0
+        }
+      },
+      {
+        "partido": "União",
+        "turno1": {
+          "favor": 1,
+          "contra": 0,
+          "total": 1,
+          "favor_pct": 100.0,
+          "contra_pct": 0.0
+        },
+        "turno2": {
+          "favor": 1,
+          "contra": 0,
+          "total": 1,
+          "favor_pct": 100.0,
+          "contra_pct": 0.0
+        }
+      },
+      {
+        "partido": "PSOL",
+        "turno1": {
+          "favor": 0,
+          "contra": 2,
+          "total": 2,
+          "favor_pct": 0.0,
+          "contra_pct": 100.0
+        },
+        "turno2": {
+          "favor": 0,
+          "contra": 2,
+          "total": 2,
+          "favor_pct": 0.0,
+          "contra_pct": 100.0
+        }
+      },
+      {
+        "partido": "Avante",
+        "turno1": {
+          "favor": 1,
+          "contra": 0,
+          "total": 1,
+          "favor_pct": 100.0,
+          "contra_pct": 0.0
+        },
+        "turno2": {
+          "favor": 1,
+          "contra": 0,
+          "total": 1,
+          "favor_pct": 100.0,
+          "contra_pct": 0.0
+        }
+      },
+      {
+        "partido": "PSD",
+        "turno1": {
+          "favor": 2,
+          "contra": 0,
+          "total": 2,
+          "favor_pct": 100.0,
+          "contra_pct": 0.0
+        },
+        "turno2": {
+          "favor": 2,
+          "contra": 0,
+          "total": 2,
+          "favor_pct": 100.0,
+          "contra_pct": 0.0
+        }
+      },
+      {
+        "partido": "Republicanos",
+        "turno1": {
+          "favor": 1,
+          "contra": 0,
+          "total": 1,
+          "favor_pct": 100.0,
+          "contra_pct": 0.0
+        },
+        "turno2": {
+          "favor": 1,
+          "contra": 0,
+          "total": 1,
+          "favor_pct": 100.0,
+          "contra_pct": 0.0
+        }
+      },
+      {
+        "partido": "PP",
+        "turno1": {
+          "favor": 2,
+          "contra": 0,
+          "total": 2,
+          "favor_pct": 100.0,
+          "contra_pct": 0.0
+        },
+        "turno2": {
+          "favor": 2,
+          "contra": 0,
+          "total": 2,
+          "favor_pct": 100.0,
+          "contra_pct": 0.0
+        }
+      },
+      {
+        "partido": "Cidadania",
+        "turno1": {
+          "favor": 0,
+          "contra": 1,
+          "total": 1,
+          "favor_pct": 0.0,
+          "contra_pct": 100.0
+        },
+        "turno2": {
+          "favor": 0,
+          "contra": 1,
+          "total": 1,
+          "favor_pct": 0.0,
+          "contra_pct": 100.0
+        }
+      },
+      {
+        "partido": "PRD",
+        "turno1": {
+          "favor": 1,
+          "contra": 0,
+          "total": 1,
+          "favor_pct": 100.0,
+          "contra_pct": 0.0
+        },
+        "turno2": {
+          "favor": 1,
+          "contra": 0,
+          "total": 1,
+          "favor_pct": 100.0,
+          "contra_pct": 0.0
+        }
+      },
+      {
+        "partido": "PL",
+        "turno1": {
+          "favor": 2,
+          "contra": 0,
+          "total": 2,
+          "favor_pct": 100.0,
+          "contra_pct": 0.0
+        },
+        "turno2": {
+          "favor": 1,
+          "contra": 0,
+          "total": 1,
+          "favor_pct": 100.0,
+          "contra_pct": 0.0
+        }
+      }
+    ]
+  },
+  "deputados": [
+    {
+      "nome": "Chico Vigilante",
+      "slug": "chico-vigilante",
+      "partido": "PT",
+      "licenciado": false,
+      "licenca_motivo": null,
+      "presenca_ordinaria": "Presente",
+      "presenca_extraordinaria": "Presente",
+      "voto_turno1": "Não",
+      "voto_turno2": "Não",
+      "voto_turno1_normalizado": "contra",
+      "voto_turno2_normalizado": "contra",
+      "observacao": null,
+      "relator": null,
+      "foto": "assets/deputados/chico-vigilante.jpg"
+    },
+    {
+      "nome": "Dayse Amarilio",
+      "slug": "dayse-amarilio",
+      "partido": "PSB",
+      "licenciado": false,
+      "licenca_motivo": null,
+      "presenca_ordinaria": "Presente",
+      "presenca_extraordinaria": "Presente",
+      "voto_turno1": "Não",
+      "voto_turno2": "Não",
+      "voto_turno1_normalizado": "contra",
+      "voto_turno2_normalizado": "contra",
+      "observacao": null,
+      "relator": null,
+      "foto": "assets/deputados/dayse-amarilio.jpg"
+    },
+    {
+      "nome": "Doutora Jane",
+      "slug": "doutora-jane",
+      "partido": "MDB",
+      "licenciado": false,
+      "licenca_motivo": null,
+      "presenca_ordinaria": "Presente",
+      "presenca_extraordinaria": "Presente",
+      "voto_turno1": "Sim",
+      "voto_turno2": "Sim",
+      "voto_turno1_normalizado": "favor",
+      "voto_turno2_normalizado": "favor",
+      "observacao": null,
+      "relator": null,
+      "foto": "assets/deputados/doutora-jane.jpg"
+    },
+    {
+      "nome": "Eduardo Pedrosa",
+      "slug": "eduardo-pedrosa",
+      "partido": "União",
+      "licenciado": false,
+      "licenca_motivo": null,
+      "presenca_ordinaria": "Presente",
+      "presenca_extraordinaria": "Presente",
+      "voto_turno1": "Sim",
+      "voto_turno2": "Sim",
+      "voto_turno1_normalizado": "favor",
+      "voto_turno2_normalizado": "favor",
+      "observacao": null,
+      "relator": "Relator CEOF",
+      "foto": "assets/deputados/eduardo-pedrosa.jpg"
+    },
+    {
+      "nome": "Fábio Felix",
+      "slug": "fabio-felix",
+      "partido": "PSOL",
+      "licenciado": false,
+      "licenca_motivo": null,
+      "presenca_ordinaria": "Presente",
+      "presenca_extraordinaria": "Presente",
+      "voto_turno1": "Não",
+      "voto_turno2": "Não",
+      "voto_turno1_normalizado": "contra",
+      "voto_turno2_normalizado": "contra",
+      "observacao": null,
+      "relator": null,
+      "foto": "assets/deputados/fabio-felix.jpg"
+    },
+    {
+      "nome": "Gabriel Magno",
+      "slug": "gabriel-magno",
+      "partido": "PT",
+      "licenciado": false,
+      "licenca_motivo": null,
+      "presenca_ordinaria": "Presente",
+      "presenca_extraordinaria": "Presente",
+      "voto_turno1": "Não",
+      "voto_turno2": "Não",
+      "voto_turno1_normalizado": "contra",
+      "voto_turno2_normalizado": "contra",
+      "observacao": null,
+      "relator": null,
+      "foto": "assets/deputados/gabriel-magno.jpg"
+    },
+    {
+      "nome": "Hermeto",
+      "slug": "hermeto",
+      "partido": "MDB",
+      "licenciado": false,
+      "licenca_motivo": null,
+      "presenca_ordinaria": "Presente",
+      "presenca_extraordinaria": "Presente",
+      "voto_turno1": "Sim",
+      "voto_turno2": "Sim",
+      "voto_turno1_normalizado": "favor",
+      "voto_turno2_normalizado": "favor",
+      "observacao": null,
+      "relator": null,
+      "foto": "assets/deputados/hermeto.jpg"
+    },
+    {
+      "nome": "Iolando",
+      "slug": "iolando",
+      "partido": "MDB",
+      "licenciado": false,
+      "licenca_motivo": null,
+      "presenca_ordinaria": "Presente",
+      "presenca_extraordinaria": "Presente",
+      "voto_turno1": "Sim",
+      "voto_turno2": "Sim",
+      "voto_turno1_normalizado": "favor",
+      "voto_turno2_normalizado": "favor",
+      "observacao": null,
+      "relator": null,
+      "foto": "assets/deputados/iolando.jpg"
+    },
+    {
+      "nome": "Jaqueline Silva",
+      "slug": "jaqueline-silva",
+      "partido": "MDB",
+      "licenciado": false,
+      "licenca_motivo": null,
+      "presenca_ordinaria": "Presente",
+      "presenca_extraordinaria": "Presente",
+      "voto_turno1": "Sim",
+      "voto_turno2": "Sim",
+      "voto_turno1_normalizado": "favor",
+      "voto_turno2_normalizado": "favor",
+      "observacao": null,
+      "relator": null,
+      "foto": "assets/deputados/jaqueline-silva.jpg"
+    },
+    {
+      "nome": "João Cardoso",
+      "slug": "joao-cardoso",
+      "partido": "Avante",
+      "licenciado": false,
+      "licenca_motivo": null,
+      "presenca_ordinaria": "Presente",
+      "presenca_extraordinaria": "Presente",
+      "voto_turno1": "Sim",
+      "voto_turno2": "Sim",
+      "voto_turno1_normalizado": "favor",
+      "voto_turno2_normalizado": "favor",
+      "observacao": null,
+      "relator": null,
+      "foto": "assets/deputados/joao-cardoso.jpg"
+    },
+    {
+      "nome": "Jorge Vianna",
+      "slug": "jorge-vianna",
+      "partido": "PSD",
+      "licenciado": false,
+      "licenca_motivo": null,
+      "presenca_ordinaria": "Presente",
+      "presenca_extraordinaria": "Presente",
+      "voto_turno1": "Sim",
+      "voto_turno2": "Sim",
+      "voto_turno1_normalizado": "favor",
+      "voto_turno2_normalizado": "favor",
+      "observacao": null,
+      "relator": null,
+      "foto": "assets/deputados/jorge-vianna.jpg"
+    },
+    {
+      "nome": "Martins Machado",
+      "slug": "martins-machado",
+      "partido": "Republicanos",
+      "licenciado": false,
+      "licenca_motivo": null,
+      "presenca_ordinaria": "Presente",
+      "presenca_extraordinaria": "Presente",
+      "voto_turno1": "Sim",
+      "voto_turno2": "Sim",
+      "voto_turno1_normalizado": "favor",
+      "voto_turno2_normalizado": "favor",
+      "observacao": null,
+      "relator": null,
+      "foto": "assets/deputados/martins-machado.jpg"
+    },
+    {
+      "nome": "Max Maciel",
+      "slug": "max-maciel",
+      "partido": "PSOL",
+      "licenciado": false,
+      "licenca_motivo": null,
+      "presenca_ordinaria": "Presente",
+      "presenca_extraordinaria": "Presente",
+      "voto_turno1": "Não",
+      "voto_turno2": "Não",
+      "voto_turno1_normalizado": "contra",
+      "voto_turno2_normalizado": "contra",
+      "observacao": null,
+      "relator": null,
+      "foto": "assets/deputados/max-maciel.jpg"
+    },
+    {
+      "nome": "Pastor Daniel de Castro",
+      "slug": "pastor-daniel-de-castro",
+      "partido": "PP",
+      "licenciado": false,
+      "licenca_motivo": null,
+      "presenca_ordinaria": "Presente",
+      "presenca_extraordinaria": "Presente",
+      "voto_turno1": "Sim",
+      "voto_turno2": "Sim",
+      "voto_turno1_normalizado": "favor",
+      "voto_turno2_normalizado": "favor",
+      "observacao": null,
+      "relator": null,
+      "foto": "assets/deputados/pastor-daniel-de-castro.jpg"
+    },
+    {
+      "nome": "Paula Belmonte",
+      "slug": "paula-belmonte",
+      "partido": "Cidadania",
+      "licenciado": false,
+      "licenca_motivo": null,
+      "presenca_ordinaria": "Presente",
+      "presenca_extraordinaria": "Presente",
+      "voto_turno1": "Não",
+      "voto_turno2": "Não",
+      "voto_turno1_normalizado": "contra",
+      "voto_turno2_normalizado": "contra",
+      "observacao": null,
+      "relator": null,
+      "foto": "assets/deputados/paula-belmonte.jpg"
+    },
+    {
+      "nome": "Pepa",
+      "slug": "pepa",
+      "partido": "PP",
+      "licenciado": false,
+      "licenca_motivo": null,
+      "presenca_ordinaria": "Presente",
+      "presenca_extraordinaria": "Presente",
+      "voto_turno1": "Sim",
+      "voto_turno2": "Sim",
+      "voto_turno1_normalizado": "favor",
+      "voto_turno2_normalizado": "favor",
+      "observacao": null,
+      "relator": null,
+      "foto": "assets/deputados/pepa.jpg"
+    },
+    {
+      "nome": "Ricardo Vale",
+      "slug": "ricardo-vale",
+      "partido": "PT",
+      "licenciado": false,
+      "licenca_motivo": null,
+      "presenca_ordinaria": "Presente",
+      "presenca_extraordinaria": "Presente",
+      "voto_turno1": "Não",
+      "voto_turno2": "Não",
+      "voto_turno1_normalizado": "contra",
+      "voto_turno2_normalizado": "contra",
+      "observacao": null,
+      "relator": null,
+      "foto": "assets/deputados/ricardo-vale.jpg"
+    },
+    {
+      "nome": "Robério Negreiros",
+      "slug": "roberio-negreiros",
+      "partido": "PSD",
+      "licenciado": false,
+      "licenca_motivo": null,
+      "presenca_ordinaria": "Presente",
+      "presenca_extraordinaria": "Presente",
+      "voto_turno1": "Sim",
+      "voto_turno2": "Sim",
+      "voto_turno1_normalizado": "favor",
+      "voto_turno2_normalizado": "favor",
+      "observacao": null,
+      "relator": "Relator CCJ",
+      "foto": "assets/deputados/roberio-negreiros.jpg"
+    },
+    {
+      "nome": "Rogerio Morro da Cruz",
+      "slug": "rogerio-morro-da-cruz",
+      "partido": "PRD",
+      "licenciado": false,
+      "licenca_motivo": null,
+      "presenca_ordinaria": "Presente",
+      "presenca_extraordinaria": "Presente",
+      "voto_turno1": "Sim",
+      "voto_turno2": "Sim",
+      "voto_turno1_normalizado": "favor",
+      "voto_turno2_normalizado": "favor",
+      "observacao": null,
+      "relator": "Relator CDESCTMAT",
+      "foto": "assets/deputados/rogerio-morro-da-cruz.jpg"
+    },
+    {
+      "nome": "Roosevelt",
+      "slug": "roosevelt",
+      "partido": "PL",
+      "licenciado": false,
+      "licenca_motivo": null,
+      "presenca_ordinaria": "Presente",
+      "presenca_extraordinaria": "Presente",
+      "voto_turno1": "Sim",
+      "voto_turno2": "Sim",
+      "voto_turno1_normalizado": "favor",
+      "voto_turno2_normalizado": "favor",
+      "observacao": null,
+      "relator": null,
+      "foto": "assets/deputados/roosevelt.jpg"
+    },
+    {
+      "nome": "Thiago Manzoni",
+      "slug": "thiago-manzoni",
+      "partido": "PL",
+      "licenciado": false,
+      "licenca_motivo": null,
+      "presenca_ordinaria": "Presente",
+      "presenca_extraordinaria": "Presente",
+      "voto_turno1": "Sim",
+      "voto_turno2": "Não votou",
+      "voto_turno1_normalizado": "favor",
+      "voto_turno2_normalizado": "nao_votou",
+      "observacao": "Esteve presente na 2ª sessão, mas não consta na lista de votação do 2º turno (não votou).",
+      "relator": null,
+      "foto": "assets/deputados/thiago-manzoni.jpg"
+    },
+    {
+      "nome": "Wellington Luiz",
+      "slug": "wellington-luiz",
+      "partido": "MDB",
+      "licenciado": false,
+      "licenca_motivo": null,
+      "presenca_ordinaria": "Presente",
+      "presenca_extraordinaria": "Presente",
+      "voto_turno1": "Sim",
+      "voto_turno2": "Sim",
+      "voto_turno1_normalizado": "favor",
+      "voto_turno2_normalizado": "favor",
+      "observacao": null,
+      "relator": null,
+      "foto": "assets/deputados/wellington-luiz.jpg"
+    },
+    {
+      "nome": "Daniel Donizet",
+      "slug": "daniel-donizet",
+      "partido": "MDB",
+      "licenciado": true,
+      "licenca_motivo": "Ausente (licenciado, AMD nº 147/2025)",
+      "presenca_ordinaria": "Ausente (licenciado, AMD nº 147/2025)",
+      "presenca_extraordinaria": "Ausente (licenciado, AMD nº 147/2025)",
+      "voto_turno1": "—",
+      "voto_turno2": "—",
+      "voto_turno1_normalizado": "licenciado",
+      "voto_turno2_normalizado": "licenciado",
+      "observacao": null,
+      "relator": null,
+      "foto": "assets/deputados/daniel-donizet.jpg"
+    },
+    {
+      "nome": "Joaquim Roriz Neto",
+      "slug": "joaquim-roriz-neto",
+      "partido": "PL",
+      "licenciado": true,
+      "licenca_motivo": "Ausente (licenciado por motivo de saúde)",
+      "presenca_ordinaria": "Ausente (licenciado por motivo de saúde)",
+      "presenca_extraordinaria": "Ausente (licenciado por motivo de saúde)",
+      "voto_turno1": "—",
+      "voto_turno2": "—",
+      "voto_turno1_normalizado": "licenciado",
+      "voto_turno2_normalizado": "licenciado",
+      "observacao": null,
+      "relator": null,
+      "foto": "assets/deputados/joaquim-roriz-neto.jpg"
+    }
+  ]
+}

@@ -66,13 +66,18 @@ def parse_listagem(html: str) -> list[tuple[str, str]]:
     return pares
 
 
-def standardize_and_save(raw_bytes: bytes, dest: Path, size: int = 500) -> None:
+def standardize_and_save(raw_bytes: bytes, dest: Path, size: int = 500, top_fraction: float = 0.1) -> None:
+    """Recorta um quadrado padronizado. `top_fraction` ancora o recorte mais
+    perto do topo da foto original (em vez de centralizar verticalmente),
+    porque os retratos oficiais da CLDF têm a cabeça próxima da borda
+    superior e um crop centralizado corta parte dela.
+    """
     img = Image.open(BytesIO(raw_bytes)).convert("RGB")
     img = ImageOps.exif_transpose(img)
     w, h = img.size
     side = min(w, h)
     left = (w - side) // 2
-    top = (h - side) // 2
+    top = int((h - side) * top_fraction)
     img = img.crop((left, top, left + side, top + side)).resize((size, size), Image.LANCZOS)
     dest.parent.mkdir(parents=True, exist_ok=True)
     img.save(dest, "JPEG", quality=87)
@@ -114,7 +119,9 @@ def main():
 
     try:
         raw = fetch(IBANEIS_URL)
-        standardize_and_save(raw, ROOT / "assets" / "ibaneis-rocha.jpg")
+        # Foto já é um close-up (fonte diferente da listagem da CLDF); precisa
+        # de mais margem no topo do que o padrão dos retratos oficiais.
+        standardize_and_save(raw, ROOT / "assets" / "ibaneis-rocha.jpg", top_fraction=0.2)
         print("OK: foto do governador Ibaneis Rocha (Wikimedia Commons, CC BY 2.0)")
     except Exception as exc:  # noqa: BLE001
         falhas.append(f"Ibaneis Rocha (erro ao baixar: {exc})")

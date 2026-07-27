@@ -39,20 +39,27 @@
 
   function renderChart() {
     const container = document.getElementById('partyChart');
-    const partidos = [...presencaData.agregados.partidos].sort((a, b) => {
-      const totalA = a[chartState.turno].total;
-      const totalB = b[chartState.turno].total;
-      return totalB - totalA || a.partido.localeCompare(b.partido);
+    const turno = chartState.turno;
+    const partidosOrig = presencaData.agregados.partidos;
+    const maxTotal = Math.max(...partidosOrig.map((p) => p[turno].total), 1);
+
+    const partidos = [...partidosOrig].sort((a, b) => {
+      const ta = a[turno];
+      const tb = b[turno];
+      const grupoA = ta.contra > ta.favor ? 1 : 0;
+      const grupoB = tb.contra > tb.favor ? 1 : 0;
+      if (grupoA !== grupoB) return grupoA - grupoB;
+      return tb.total - ta.total || a.partido.localeCompare(b.partido);
     });
 
     container.innerHTML = partidos
       .map((p) => {
-        const t = p[chartState.turno];
+        const t = p[turno];
         const favorW = chartState.mode === 'absoluto'
-          ? (t.total ? (t.favor / t.total) * 100 : 0)
+          ? (t.favor / maxTotal) * 100
           : t.favor_pct;
         const contraW = chartState.mode === 'absoluto'
-          ? (t.total ? (t.contra / t.total) * 100 : 0)
+          ? (t.contra / maxTotal) * 100
           : t.contra_pct;
         const totalLabel = chartState.mode === 'absoluto'
           ? `${t.favor}×${t.contra}`
@@ -187,7 +194,7 @@
         <div class="modal__citacao">
           <p class="modal__citacao-tema">${m.tema}</p>
           <p class="modal__citacao-texto">“${m.citacao}”</p>
-          <p class="modal__citacao-sessao">${m.sessao}</p>
+          <p class="modal__citacao-sessao">${m.sessao.replace(/\s*\([^)]*\)\s*$/, '')}</p>
         </div>`
           )
           .join('')
